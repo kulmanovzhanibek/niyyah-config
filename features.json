@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "ayahApp": {
-    "enabled": false,
+    "enabled": true,
     "ios": "https://apps.apple.com/app/id6836658183",
     "android": ""
   }
